@@ -1,0 +1,10 @@
+{
+  "name": "ai-phone-line",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4",
+    "yemot-router2": "latest"
+  }
+}
